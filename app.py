@@ -1,3 +1,6 @@
+import Flask
+
+app = Flask(__name__)
 print ('New Python file')
 print ('New file for GitHub Project')
 
@@ -17,3 +20,16 @@ def farewell(name):
 
 # Calling the farewell function
 print(farewell("Aditya"))
+
+# Adding a new line to the code
+print ('Added new routes for greet and farewell functions routes')
+
+
+@app.route('/greet/<name>')
+def greet_route(name):
+    return greet(name) 
+
+@app.route('/farewell/<name>')
+def farewell_route(name):
+    return farewell(name)
+
