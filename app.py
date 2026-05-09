@@ -33,3 +33,5 @@ def greet_route(name):
 def farewell_route(name):
     return farewell(name)
 
+@app.route('/')
+print ('Incorrect route definition, should be a function definition')
